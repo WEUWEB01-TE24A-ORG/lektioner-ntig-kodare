@@ -1,4 +1,9 @@
 /* Enkel CSS-reset */
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Michroma&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Quattrocento:wght@400;700&family=Redaction+50:ital,wght@0,400;0,700;1,400&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+</style>
+
 html {
     box-sizing: border-box;
 }
@@ -13,6 +18,76 @@ img {
     max-width: 100%;
     height: auto;
 }
+
+/* Sidans utseende */
+
 body{
     background-color: rgb(219, 219, 222);
+}
+.kontainer {
+    background-color: rgb(183, 183, 183);
+    width: 800px;
+    height: 100%;
+margin: auto;
+padding: 50px;
+}
+/* sidhuvudets utseende */
+header {
+
+    h1 {
+       text-align: center; 
+       font-family: "Michroma", sans-serif;
+       padding: 10px;
+    }
+    nav {
+        text-align: center;
+        a {
+            background-color: rgb(122, 165, 235);
+            color: black;
+            text-decoration: none;
+            padding: 10px;
+            max-width: 150px;
+            display: inline-block;
+        }
+        a:hover {
+            background-color: rgb(0, 67, 251);
+        }
+        a.aktiv {
+            background-color: rgb(0, 67, 251);
+        }
+        
+    }
+}
+
+main {
+    h2 {
+        padding: 10px;
+text-align: center;
+font-family: "Michroma", sans-serif;
+
+    }
+    figure {
+        width: 500px;
+        padding: 20px;
+        margin: auto;
+        img {
+            display: block;
+            margin: auto;
+        }
+        figcaption {
+            text-align: center;
+            font-family: "Michroma", sans-serif;
+        }
+    }
+    p {
+        text-align: center;
+        font-family: "Michroma", sans-serif;
+    }
+}
+
+footer {
+    p {
+        text-align: center;
+        font-family: "Michroma", sans-serif;
+    }
 }
